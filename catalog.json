@@ -47868,6 +47868,324 @@
               "solutionHinglish": "Ans (A) वे जो अपनी पुण्य प्राप्ति से दूसरों की सहायता करते थे\nExplanation: महायान परंपरा में बोधिसत्व उन परम करुणामयी जीवों को माना जाता था, जो अपने पुण्य के बल से स्वयं निर्वाण को टालकर दूसरों की मुक्ति और सहायता में लगे रहते थे।"
             }
           ]
+        },
+        {
+          "id": "t_1798040757809",
+          "name": "Practice Set 08 - Jainism",
+          "questions": [
+            {
+              "id": 1,
+              "question": "जैन धर्म के 24वें तथा अंतिम तीर्थंकर वर्धमान महावीर किस क्षत्रिय कुल से संबंधित थे?\nTo which Kshatriya clan did Vardhamana Mahavira, the 24th and last Tirthankara of Jainism, belong?",
+              "options": [
+                "(A) शाक्य कुल / Shakya clan",
+                "(B) कुरु कुल / Kuru clan",
+                "(C) लिच्छवि / ज्ञातृक कुल / Lichchhavi / Jnatrika clan",
+                "(D) इक्ष्वाकु कुल / Ikshvaku clan"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) लिच्छवि / ज्ञातृक कुल / Lichchhavi / Jnatrika clan\nExplanation: जैन धर्म के 24वें और अंतिम तीर्थंकर वर्धमान महावीर का संबंध लिच्छवि गणराज्य (वज्जि संघ) के ज्ञातृक (Jnatrika) क्षत्रिय कुल से था। (शाक्य कुल से गौतम बुद्ध संबंधित थे।)"
+            },
+            {
+              "id": 2,
+              "question": "वर्धमान महावीर ने अपनी शिक्षाएँ किस भाषा में दी थीं ताकि साधारण जन भी उन्हें समझ सकें?\nIn which language did Vardhamana Mahavira give his teachings so that ordinary people could also understand them?",
+              "options": [
+                "(A) प्राकृत / Prakrit",
+                "(B) संस्कृत / Sanskrit",
+                "(C) पालि / Pali",
+                "(D) अपभ्रंश / Apabhramsha"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) प्राकृत / Prakrit\nExplanation: महावीर ने अपनी शिक्षाएँ जनसामान्य की भाषा 'प्राकृत' (मुख्यतः अर्धमागधी प्राकृत) में दीं ताकि आम लोग आसानी से समझ सकें। (प्रारंभिक बौद्ध ग्रंथ मुख्य रूप से पालि भाषा में लिखे गए थे।)"
+            },
+            {
+              "id": 3,
+              "question": "मगध में बोली जाने वाली प्राकृत भाषा को किस नाम से जाना जाता था?\nBy what name was the Prakrit language spoken in Magadha known?",
+              "options": [
+                "(A) शौरसेनी / Shauraseni",
+                "(B) अर्धमागधी / Ardhamagadhi",
+                "(C) पैशाची / Paishachi",
+                "(D) मागधी / Magadhi"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) मागधी / Magadhi\nExplanation: NCERT के अनुसार देश के अलग-अलग हिस्सों में प्राकृत के अलग रूप प्रचलित थे, जिनका नाम उस क्षेत्र के नाम पर पड़ा था। इसलिए मगध में बोली जाने वाली प्राकृत भाषा 'मागधी' (Magadhi) कहलाती थी।"
+            },
+            {
+              "id": 4,
+              "question": "वर्तमान रूप में उपलब्ध जैन धर्म की शिक्षाएँ लगभग 1500 वर्ष पूर्व किस स्थान पर लिखी गई थीं?\nAt which place were the teachings of Jainism, as available in their present form, written down about 1500 years ago?",
+              "options": [
+                "(A) पाटलिपुत्र (बिहार) / Pataliputra (Bihar)",
+                "(B) वल्लभी (गुजरात) / Valabhi (Gujarat)",
+                "(C) वैशाली (बिहार) / Vaishali (Bihar)",
+                "(D) श्रवणबेलगोला (कर्नाटक) / Shravanabelagola (Karnataka)"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) वल्लभी (गुजरात) / Valabhi (Gujarat)\nExplanation: NCERT के अनुसार वर्तमान रूप में उपलब्ध जैन धर्म की शिक्षाएँ लगभग 1500 वर्ष पूर्व गुजरात के 'वल्लभी' (Valabhi) नामक स्थान पर (द्वितीय जैन संगीति के दौरान) लिखी गई थीं।"
+            },
+            {
+              "id": 5,
+              "question": "'जैन' शब्द किस मूल शब्द से निकला है और इसका शाब्दिक अर्थ क्या है?\nFrom which root word is the word 'Jain' derived and what is its literal meaning?",
+              "options": [
+                "(A) ज्ञान – सर्वज्ञ / Gyan - Omniscient",
+                "(B) जीव – प्राणी / Jiva - Living being",
+                "(C) जय – अमर / Jaya - Immortal",
+                "(D) जिन – विजेता / Jina - Conqueror"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) जिन – विजेता / Jina - Conqueror\nExplanation: 'जैन' शब्द संस्कृत मूल शब्द 'जिन' (Jina) से बना है, जिसका अर्थ 'विजेता' (जिसने अपनी इंद्रियों और इच्छाओं पर विजय प्राप्त कर ली हो) होता है।"
+            },
+            {
+              "id": 6,
+              "question": "जैन परंपरा के अनुसार वर्धमान महावीर से पहले कितने तीर्थंकर हो चुके थे?\nAccording to Jain tradition, how many Tirthankaras had preceded Vardhamana Mahavira?",
+              "options": [
+                "(A) 23",
+                "(B) 24",
+                "(C) 22",
+                "(D) 25"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) 23\nExplanation: जैन परंपरा में कुल 24 तीर्थंकर माने गए हैं। वर्धमान महावीर 24वें तथा अंतिम तीर्थंकर थे, इसलिए उनसे पहले 23 तीर्थंकर हो चुके थे।"
+            },
+            {
+              "id": 7,
+              "question": "जैन दर्शन की सबसे महत्वपूर्ण अवधारणा क्या है?\nWhat is the most important concept of Jaina philosophy?",
+              "options": [
+                "(A) ईश्वर ही सृष्टि का एकमात्र रचयिता है / God is the sole creator of the universe",
+                "(B) केवल मनुष्यों में ही आत्मा का वास होता है / Only human beings possess a soul",
+                "(C) संपूर्ण विश्व प्राणवान है और पत्थर, चट्टान व जल में भी जीवन होता है / The entire world is animated: even stones, rocks and water have life",
+                "(D) वैदिक यज्ञों और बलि से ही मोक्ष प्राप्त होता है / Liberation is attained only through Vedic sacrifices and offerings"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) संपूर्ण विश्व प्राणवान है और पत्थर, चट्टान व जल में भी जीवन होता है\nExplanation: जैन दर्शन की सबसे प्रमुख अवधारणा यह है कि संपूर्ण विश्व प्राणवान है—यहाँ तक कि पत्थर, चट्टान और जल में भी जीवन (आत्मा) होता है।"
+            },
+            {
+              "id": 8,
+              "question": "प्रारंभिक काल में मुख्य रूप से समाज के किस वर्ग ने जैन धर्म का सर्वाधिक समर्थन किया?\nIn the early period, which section of society mainly gave the greatest support to Jainism?",
+              "options": [
+                "(A) किसानों ने / Farmers",
+                "(B) व्यापारियों ने / Traders",
+                "(C) पुरोहितों ने / Priests",
+                "(D) सैनिकों ने / Soldiers"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) व्यापारियों ने / Traders\nExplanation: प्रारंभिक काल में मुख्यतः व्यापारियों ने जैन धर्म का सर्वाधिक समर्थन किया। किसानों के लिए अहिंसा के कठोर नियमों का पालन करना कठिन था क्योंकि फसल की रक्षा के लिए कीड़े-मकोड़ों को मारना पड़ता था।"
+            },
+            {
+              "id": 9,
+              "question": "जैन साधु और साध्वियों द्वारा पालन किए जाने वाले पाँच महाव्रतों में कौन-सा शामिल नहीं है?\nWhich of the following is NOT included in the five great vows (Mahavratas) followed by Jain monks and nuns?",
+              "options": [
+                "(A) मूर्ति पूजा करना / Worshipping idols",
+                "(B) चोरी न करना (अस्तेय) / Not stealing (Asteya)",
+                "(C) धन संग्रह न करना (अपरिग्रह) / Not accumulating wealth (Aparigraha)",
+                "(D) ब्रह्मचर्य का पालन करना / Observing celibacy (Brahmacharya)"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) मूर्ति पूजा करना / Worshipping idols\nExplanation: जैन धर्म के पाँच महाव्रत हैं—अहिंसा (हत्या न करना), सत्य (झूठ न बोलना), अस्तेय (चोरी न करना), अपरिग्रह (धन संग्रह न करना) और ब्रह्मचर्य। 'मूर्ति पूजा करना' इनमें शामिल नहीं है।"
+            },
+            {
+              "id": 10,
+              "question": "वर्धमान महावीर ने किस आयु में घर छोड़ा और कितने वर्षों की कठिन तपस्या के बाद उन्हें ज्ञान प्राप्त हुआ?\nAt what age did Vardhamana Mahavira leave home and after how many years of hard penance did he attain knowledge?",
+              "options": [
+                "(A) 29 वर्ष की आयु में घर छोड़ा, 6 वर्ष तपस्या की / Left home at 29, did penance for 6 years",
+                "(B) 35 वर्ष की आयु में घर छोड़ा, 10 वर्ष तपस्या की / Left home at 35, did penance for 10 years",
+                "(C) 25 वर्ष की आयु में घर छोड़ा, 14 वर्ष तपस्या की / Left home at 25, did penance for 14 years",
+                "(D) 30 वर्ष की आयु में घर छोड़ा, 12 वर्ष तपस्या की / Left home at 30, did penance for 12 years"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) 30 वर्ष की आयु में घर छोड़ा, 12 वर्ष तपस्या की\nExplanation: वर्धमान महावीर ने 30 वर्ष की आयु में गृहत्याग किया और 12 वर्षों की कठिन तपस्या के बाद (42 वर्ष की आयु में) उन्हें कैवल्य (ज्ञान) प्राप्त हुआ। (29 वर्ष में गृहत्याग व 6 वर्ष तपस्या गौतम बुद्ध से संबंधित है।)"
+            },
+            {
+              "id": 11,
+              "question": "जैन धर्म के प्रथम तीर्थंकर कौन थे?\nWho was the first Tirthankara of Jainism?",
+              "options": [
+                "(A) पार्श्वनाथ / Parshvanatha",
+                "(B) ऋषभदेव / Rishabhadeva",
+                "(C) अरिष्टनेमि / Arishtanemi",
+                "(D) महावीर / Mahavira"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) ऋषभदेव / Rishabhadeva\nExplanation: जैन धर्म के प्रथम तीर्थंकर एवं संस्थापक ऋषभदेव (आदिनाथ) थे।\nअन्य प्रमुख तीर्थंकर:\n• अरिष्टनेमि (नेमिनाथ) → 22वें\n• पार्श्वनाथ → 23वें\n• वर्धमान महावीर → 24वें एवं अंतिम"
+            },
+            {
+              "id": 12,
+              "question": "जैन धर्म के 'त्रिरत्न' (Three Jewels) में निम्नलिखित में से कौन-सा सम्मिलित नहीं है?\nWhich of the following is NOT included in the 'Triratna' (Three Jewels) of Jainism?",
+              "options": [
+                "(A) सम्यक दर्शन (विश्वास) / Right Faith (Samyak Darshan)",
+                "(B) सम्यक ज्ञान / Right Knowledge (Samyak Gyan)",
+                "(C) सम्यक आजीविका / Right Livelihood (Samyak Ajivika)",
+                "(D) सम्यक आचरण (चरित्र) / Right Conduct (Samyak Charitra)"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) सम्यक आजीविका / Right Livelihood (Samyak Ajivika)\nExplanation: जैन धर्म के त्रिरत्न हैं—सम्यक दर्शन, सम्यक ज्ञान और सम्यक आचरण (चरित्र)। 'सम्यक आजीविका' बौद्ध धर्म के आष्टांगिक मार्ग का हिस्सा है।"
+            },
+            {
+              "id": 13,
+              "question": "वर्धमान महावीर का जन्म किस स्थान पर हुआ था?\nWhere was Vardhamana Mahavira born?",
+              "options": [
+                "(A) लुम्बिनी / Lumbini",
+                "(B) सारनाथ / Sarnath",
+                "(C) कुशीनगर / Kushinagar",
+                "(D) कुण्डग्राम (वैशाली के निकट) / Kundagrama (near Vaishali)"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) कुण्डग्राम (वैशाली के निकट) / Kundagrama (near Vaishali)\nExplanation: वर्धमान महावीर का जन्म वैशाली के निकट 'कुण्डग्राम' में हुआ था।\nस्लाइड नोट (गौतम बुद्ध):\n• लुम्बिनी → जन्म\n• सारनाथ → प्रथम उपदेश\n• कुशीनगर → महापरिनिर्वाण"
+            },
+            {
+              "id": 14,
+              "question": "वर्धमान महावीर को निर्वाण (मृत्यु) की प्राप्ति किस स्थान पर हुई थी?\nAt which place did Vardhamana Mahavira attain Nirvana (death)?",
+              "options": [
+                "(A) पावापुरी / Pavapuri",
+                "(B) राजगीर / Rajgir",
+                "(C) बोधगया / Bodh Gaya",
+                "(D) उज्जैन / Ujjain"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) पावापुरी / Pavapuri\nExplanation: वर्धमान महावीर को निर्वाण (मृत्यु) की प्राप्ति बिहार के 'पावापुरी' (राजगीर के पास) नामक स्थान पर हुई थी। (बोधगया में गौतम बुद्ध को ज्ञान प्राप्त हुआ था।)"
+            },
+            {
+              "id": 15,
+              "question": "जैन मान्यता के अनुसार, जन्म और पुनर्जन्म का चक्र किसके द्वारा निर्धारित होता है?\nAccording to Jain belief, what determines the cycle of birth and rebirth?",
+              "options": [
+                "(A) पुरोहितों के अनुष्ठान द्वारा / Rituals performed by priests",
+                "(B) राजा के दान द्वारा / Donations by the king",
+                "(C) कर्म के द्वारा / Karma",
+                "(D) जन्म के वर्ण द्वारा / Varna by birth"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) कर्म के द्वारा / Karma\nExplanation: NCERT के अनुसार जैन मान्यता यह है कि जन्म और पुनर्जन्म का चक्र 'कर्म' के द्वारा निर्धारित होता है; कर्म के चक्र से मुक्ति के लिए त्याग और तपस्या आवश्यक मानी गई है।"
+            },
+            {
+              "id": 16,
+              "question": "प्रसिद्ध जैन ग्रंथ 'उत्तराध्ययन सूत्र' किस भाषा में लिखा गया है?\nIn which language is the famous Jain text 'Uttaradhyayana Sutra' written?",
+              "options": [
+                "(A) संस्कृत / Sanskrit",
+                "(B) प्राकृत / Prakrit",
+                "(C) तमिल / Tamil",
+                "(D) पालि / Pali"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) प्राकृत / Prakrit\nExplanation: प्रसिद्ध जैन ग्रंथ 'उत्तराध्ययन सूत्र' (Uttaradhyayana Sutra) प्राकृत भाषा (अर्धमागधी प्राकृत) में लिखा गया है।"
+            },
+            {
+              "id": 17,
+              "question": "मगध में पड़े भीषण अकाल के बाद जैन धर्म किन दो प्रमुख संप्रदायों में विभाजित हो गया?\nAfter the severe famine in Magadha, into which two major sects was Jainism divided?",
+              "options": [
+                "(A) श्वेतांबर और दिगंबर / Shvetambara and Digambara",
+                "(B) हीनयान और महायान / Hinayana and Mahayana",
+                "(C) आलवार और नयनार / Alvars and Nayanars",
+                "(D) थेरवाद और वज्रयान / Theravada and Vajrayana"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) श्वेतांबर और दिगंबर / Shvetambara and Digambara\nExplanation: मगध में पड़े भीषण अकाल के बाद जैन धर्म दो प्रमुख संप्रदायों—श्वेतांबर (श्वेत वस्त्र धारण करने वाले, स्थूलभद्र के नेतृत्व में) और दिगंबर (वस्त्र त्यागने वाले, भद्रबाहु के नेतृत्व में)—में विभाजित हो गया।"
+            },
+            {
+              "id": 18,
+              "question": "भद्रबाहु के नेतृत्व में जैन भिक्षुओं का एक समूह अकाल से बचने के लिए दक्षिण भारत के किस प्रसिद्ध स्थल पर गया था?\nTo which famous place in South India did a group of Jain monks led by Bhadrabahu go to escape the famine?",
+              "options": [
+                "(A) कांचीपुरम / Kanchipuram",
+                "(B) मदुरै / Madurai",
+                "(C) अमरावती / Amaravati",
+                "(D) श्रवणबेलगोला / Shravanabelagola"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) श्रवणबेलगोला / Shravanabelagola\nExplanation: मगध के अकाल से बचने के लिए भद्रबाहु के नेतृत्व में जैन भिक्षुओं का समूह दक्षिण भारत में कर्नाटक के 'श्रवणबेलगोला' चला गया था (कहा जाता है कि चंद्रगुप्त मौर्य भी उनके साथ गए थे)।"
+            },
+            {
+              "id": 19,
+              "question": "23वें तीर्थंकर पार्श्वनाथ द्वारा प्रतिपादित चार व्रतों में महावीर ने कौन-सा पाँचवाँ व्रत जोड़ा था?\nWhich fifth vow did Mahavira add to the four vows propounded by the 23rd Tirthankara Parshvanatha?",
+              "options": [
+                "(A) अहिंसा / Ahimsa (Non-violence)",
+                "(B) ब्रह्मचर्य / Brahmacharya (Celibacy)",
+                "(C) अस्तेय / Asteya (Non-stealing)",
+                "(D) अपरिग्रह / Aparigraha (Non-possession)"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) ब्रह्मचर्य / Brahmacharya (Celibacy)\nExplanation: 23वें तीर्थंकर पार्श्वनाथ ने चार व्रत (अहिंसा, सत्य, अस्तेय/चोरी न करना, अपरिग्रह/धन संग्रह न करना) दिए थे। 24वें तीर्थंकर महावीर ने इनमें पाँचवाँ व्रत 'ब्रह्मचर्य' जोड़ा।"
+            },
+            {
+              "id": 20,
+              "question": "जैन विद्वानों ने किन भाषाओं में साहित्य का सृजन किया है?\nIn which languages did Jaina scholars produce literature?",
+              "options": [
+                "(A) केवल प्राकृत में / Only in Prakrit",
+                "(B) केवल प्राकृत और पालि में / Only in Prakrit and Pali",
+                "(C) प्राकृत, संस्कृत और तमिल में / In Prakrit, Sanskrit and Tamil",
+                "(D) केवल संस्कृत और हिंदी में / Only in Sanskrit and Hindi"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) प्राकृत, संस्कृत और तमिल में / In Prakrit, Sanskrit and Tamil\nExplanation: NCERT के अनुसार जैन विद्वानों ने विभिन्न भाषाओं—प्राकृत, संस्कृत और तमिल—में समृद्ध साहित्य का सृजन किया।"
+            },
+            {
+              "id": 21,
+              "question": "वर्धमान महावीर के पिता सिद्धार्थ किस क्षत्रिय कुल के प्रधान थे?\nSiddhartha, the father of Vardhamana Mahavira, was the head of which Kshatriya clan?",
+              "options": [
+                "(A) शाक्य कुल / Shakya clan",
+                "(B) मल्ल कुल / Malla clan",
+                "(C) कोलीय कुल / Koliya clan",
+                "(D) ज्ञातृक कुल / Jnatrika clan"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) ज्ञातृक कुल / Jnatrika clan\nExplanation: महावीर के पिता सिद्धार्थ ज्ञातृक (Jnatrika) क्षत्रिय कुल के प्रधान थे।"
+            },
+            {
+              "id": 22,
+              "question": "जैन धर्म और बौद्ध धर्म के बीच अंतर के संबंध में कौन-सा कथन सही है?\nWhich statement is correct regarding the difference between Jainism and Buddhism?",
+              "options": [
+                "(A) जैन धर्म ने वेदों की प्रामाणिकता को स्वीकार किया, जबकि बौद्ध धर्म ने नहीं / Jainism accepted the authority of the Vedas, whereas Buddhism did not",
+                "(B) जैन धर्म ने वर्ण व्यवस्था की निंदा नहीं की, जबकि बौद्ध धर्म ने इसकी स्पष्ट निंदा की / Jainism did not condemn the varna system, whereas Buddhism clearly condemned it",
+                "(C) जैन धर्म में अहिंसा पर कम बल दिया गया, जबकि बौद्ध धर्म में अधिक / Jainism laid less stress on non-violence, whereas Buddhism laid more",
+                "(D) जैन धर्म ने देवताओं के अस्तित्व को पूरी तरह नकार दिया, जबकि बौद्ध धर्म ने स्वीकार किया / Jainism completely denied the existence of gods, whereas Buddhism accepted it"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) जैन धर्म ने वर्ण व्यवस्था की निंदा नहीं की, जबकि बौद्ध धर्म ने इसकी स्पष्ट निंदा की\nExplanation: बौद्ध धर्म ने वर्ण व्यवस्था की स्पष्ट निंदा की, जबकि जैन धर्म ने इसकी उस प्रकार निंदा नहीं की (महावीर के अनुसार पूर्वजन्म के पुण्य/पाप के आधार पर व्यक्ति का जन्म उच्च या निम्न वर्ण में होता है)। दोनों ही धर्मों ने वेदों की प्रामाणिकता को अस्वीकार किया और जैन धर्म में अहिंसा पर अधिक कठोर बल दिया गया।"
+            },
+            {
+              "id": 23,
+              "question": "प्रथम जैन संगीति (परिषद) कहाँ आयोजित की गई थी?\nWhere was the First Jain Council held?",
+              "options": [
+                "(A) पाटलिपुत्र / Pataliputra",
+                "(B) वल्लभी / Valabhi",
+                "(C) राजगृह / Rajagriha",
+                "(D) वैशाली / Vaishali"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) पाटलिपुत्र / Pataliputra\nExplanation: प्रथम जैन संगीति स्थूलभद्र की अध्यक्षता में पाटलिपुत्र में आयोजित हुई थी।\nस्लाइड नोट:\n• वल्लभी → द्वितीय जैन संगीति\n• राजगृह → प्रथम बौद्ध संगीति\n• वैशाली → द्वितीय बौद्ध संगीति"
+            },
+            {
+              "id": 24,
+              "question": "महावीर के उपदेशों के अनुसार, सत्य जानने की इच्छा रखने वाले स्त्री-पुरुषों के लिए क्या आवश्यक था?\nAccording to Mahavira's teachings, what was necessary for men and women who wished to know the truth?",
+              "options": [
+                "(A) केवल पुरुष ही संघ में प्रवेश कर सकते थे, स्त्रियाँ नहीं / Only men could enter the Sangha, not women",
+                "(B) विवाहित व्यक्ति बिना किसी अनुमति के संघ में आ सकते थे / Married persons could join the Sangha without any permission",
+                "(C) सत्य जानने की इच्छा रखने वाले प्रत्येक स्त्री और पुरुष को अपना घर छोड़ देना चाहिए / Every man and woman who wished to know the truth must leave their home",
+                "(D) संघ में रहने वालों को कृषि कार्य करना अनिवार्य था / Those living in the Sangha had to do agricultural work"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) सत्य जानने की इच्छा रखने वाले प्रत्येक स्त्री और पुरुष को अपना घर छोड़ देना चाहिए\nExplanation: महावीर का मुख्य उपदेश था कि जो स्त्री या पुरुष सत्य को जानना चाहते हैं, उन्हें अपना घर छोड़ देना चाहिए और अहिंसा के नियमों का कड़ाई से पालन करना चाहिए।"
+            },
+            {
+              "id": 25,
+              "question": "महावीर की माता त्रिशला किस प्रमुख गणराज्य के शासक चेटक की बहन थीं?\nMahavira's mother Trishala was the sister of Chetaka, the ruler of which prominent republic?",
+              "options": [
+                "(A) शाक्य गणराज्य / Shakya republic",
+                "(B) मल्ल गणराज्य / Malla republic",
+                "(C) कुरु गणराज्य / Kuru republic",
+                "(D) लिच्छवि गणराज्य / Lichchhavi republic"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) लिच्छवि गणराज्य / Lichchhavi republic\nExplanation: महावीर की माता त्रिशला वैशाली के लिच्छवि गणराज्य के शासक (प्रमुख) चेटक की बहन थीं।"
+            },
+            {
+              "id": 26,
+              "question": "कलिंग के किस शासक ने जैन धर्म को संरक्षण दिया, जिसका विवरण हाथीगुम्फा अभिलेख में मिलता है?\nWhich ruler of Kalinga patronised Jainism, as described in the Hathigumpha inscription?",
+              "options": [
+                "(A) खारवेल / Kharavela",
+                "(B) अजातशत्रु / Ajatashatru",
+                "(C) बिम्बिसार / Bimbisara",
+                "(D) रुद्रदामन / Rudradaman"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) खारवेल / Kharavela\nExplanation: कलिंग के चेदि वंश के शासक खारवेल जैन धर्म के महान संरक्षक थे। उनके शासनकाल और जैन धर्म से जुड़े कार्यों का विवरण ओडिशा की उदयगिरि पहाड़ियों में स्थित 'हाथीगुम्फा अभिलेख' में मिलता है।"
+            }
+          ]
         }
       ]
     }
