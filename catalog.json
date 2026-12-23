@@ -46062,6 +46062,259 @@
           ]
         }
       ]
+    },
+    {
+      "id": "b_1798033370022",
+      "title": "GS",
+      "subject": "General Studies",
+      "topics": [
+        {
+          "id": "t_1798033370022",
+          "name": "Practice Set 01 - Indus Valley Civilization",
+          "questions": [
+            {
+              "id": 1,
+              "question": "पुरातत्वविदों के अनुसार 'परिपक्व हड़प्पा संस्कृति' का काल निर्धारण क्या माना गया है?\nAccording to archaeologists, what is the dating of the 'Mature Harappan culture'?",
+              "options": [
+                "(A) 3200 ईसा पूर्व से 2600 ईसा पूर्व / 3200 BCE to 2600 BCE",
+                "(B) 2600 ईसा पूर्व से 1900 ईसा पूर्व / 2600 BCE to 1900 BCE",
+                "(C) 1900 ईसा पूर्व से 1300 ईसा पूर्व / 1900 BCE to 1300 BCE",
+                "(D) 1500 ईसा पूर्व से 1000 ईसा पूर्व / 1500 BCE to 1000 BCE"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) 2600 ईसा पूर्व से 1900 ईसा पूर्व (2600 BCE to 1900 BCE)\nExplanation: पुरातत्वविदों (NCERT के अनुसार) परिपक्व हड़प्पा संस्कृति (Mature Harappan culture) का काल निर्धारण लगभग 2600 BCE से 1900 BCE के बीच माना जाता है।"
+            },
+            {
+              "id": 2,
+              "question": "हड़प्पा सभ्यता की सबसे विशिष्ट पुरावस्तु 'हड़प्पाई मुहर' सामान्यतः किस पत्थर से बनाई जाती थी?\nThe most distinctive artefact of the Harappan civilisation, the 'Harappan seal', was generally made of which stone?",
+              "options": [
+                "(A) बलुआ पत्थर / Sandstone",
+                "(B) संगमरमर / Marble",
+                "(C) ग्रेनाइट / Granite",
+                "(D) सेलखड़ी / Steatite"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) सेलखड़ी / Steatite\nExplanation: हड़प्पा सभ्यता की मुहरें (Harappan seals) मुख्य रूप से 'सेलखड़ी' (Steatite) नामक मुलायम पत्थर से बनाई जाती थीं।"
+            },
+            {
+              "id": 3,
+              "question": "हड़प्पा सभ्यता के किस पुरास्थल से 'जुते हुए खेत' के साक्ष्य प्राप्त हुए हैं, जिनमें हल रेखाओं के दो समूह एक-दूसरे को समकोण पर काटते थे?\nFrom which archaeological site of the Harappan civilisation have evidence of 'ploughed fields' been found, in which two sets of furrow marks cut each other at right angles?",
+              "options": [
+                "(A) कालीबंगन / Kalibangan (राजस्थान)",
+                "(B) बनावली / Banawali (हरियाणा)",
+                "(C) लोथल / Lothal (गुजरात)",
+                "(D) धौलावीरा / Dholavira (गुजरात)"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) कालीबंगन / Kalibangan (राजस्थान)\nExplanation: राजस्थान के कालीबंगन से जुते हुए खेत के साक्ष्य मिले हैं, जहाँ हल रेखाएँ एक-दूसरे को समकोण पर काटती थीं (इससे पता चलता है कि एक साथ दो अलग-अलग फसलें उगाई जाती थीं)।"
+            },
+            {
+              "id": 4,
+              "question": "(मार्च 2026): ICC पुरुष T20 विश्व कप 2026 का फ़ाइनल किसने और किस अंतर से जीता?\n(March 2026): Who won the final of the ICC Men's T20 World Cup 2026 and by what margin?",
+              "options": [
+                "(A) भारत ने इंग्लैंड को 7 रन से हराया / India defeated England by 7 runs",
+                "(B) न्यूज़ीलैंड ने भारत को हराया / New Zealand defeated India",
+                "(C) भारत ने न्यूज़ीलैंड को 10 विकेट से हराया / India defeated New Zealand by 10 wickets",
+                "(D) भारत ने न्यूज़ीलैंड को 96 रन से हराया / India defeated New Zealand by 96 runs"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) भारत ने न्यूज़ीलैंड को 96 रन से हराया / India defeated New Zealand by 96 runs\nExplanation: ICC Men's T20 World Cup 2026 के फाइनल में भारत ने न्यूज़ीलैंड को 96 रन से हराकर खिताब जीता।"
+            },
+            {
+              "id": 5,
+              "question": "(जुलाई 2026): FIFA विश्व कप 2026 (48 टीमों वाला पहला संस्करण) का विजेता कौन बना?\n(July 2026): Who became the winner of the FIFA World Cup 2026 (the first edition with 48 teams)?",
+              "options": [
+                "(A) स्पेन / Spain",
+                "(B) अर्जेंटीना / Argentina",
+                "(C) फ्रांस / France",
+                "(D) इंग्लैंड / England"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) स्पेन / Spain\nExplanation: 48 टीमों वाले पहले FIFA विश्व कप 2026 का विजेता स्पेन (Spain) बना।"
+            },
+            {
+              "id": 6,
+              "question": "(सितंबर 2026): 18वाँ BRICS शिखर सम्मेलन कहाँ आयोजित हुआ?\n(September 2026): Where was the 18th BRICS Summit held?",
+              "options": [
+                "(A) रियो डी जनेरियो (ब्राज़ील) / Rio de Janeiro (Brazil)",
+                "(B) बीजिंग (चीन) / Beijing (China)",
+                "(C) कज़ान (रूस) / Kazan (Russia)",
+                "(D) भारत मंडपम, नई दिल्ली / Bharat Mandapam, New Delhi"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) भारत मंडपम, नई दिल्ली / Bharat Mandapam, New Delhi\nExplanation: 18वाँ BRICS शिखर सम्मेलन 12-13 सितंबर 2026 को भारत मंडपम, नई दिल्ली में आयोजित हुआ।"
+            },
+            {
+              "id": 7,
+              "question": "(सितंबर 2026): BRICS 2026 के संदर्भ में कौन-सा कथन सही है?\n(September 2026): Which statement is correct with reference to BRICS 2026?",
+              "options": [
+                "(A) यह भारत की पहली BRICS अध्यक्षता थी / This was India's first BRICS presidency",
+                "(B) यह भारत की चौथी अध्यक्षता थी / This was India's fourth presidency",
+                "(C) यह भारत की तीसरी अध्यक्षता थी / This was India's third presidency",
+                "(D) यह भारत की दूसरी अध्यक्षता थी / This was India's second presidency"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) यह भारत की चौथी अध्यक्षता थी / This was India's fourth presidency\nExplanation: भारत ने इससे पहले 2012, 2016 और 2021 में BRICS की अध्यक्षता की थी। 2026 में यह भारत की चौथी अध्यक्षता थी।"
+            },
+            {
+              "id": 8,
+              "question": "निम्नलिखित में से किन हड़प्पा स्थलों से 'मिट्टी के बने हल के प्रतिरूप' प्राप्त हुए हैं?\nFrom which of the following Harappan sites have 'terracotta models of the plough' been found?",
+              "options": [
+                "(A) मोहनजोदड़ो और हड़प्पा / Mohenjodaro and Harappa",
+                "(B) लोथल और रंगपुर / Lothal and Rangpur",
+                "(C) चोलिस्तान और बनावली / Cholistan and Banawali",
+                "(D) नागेश्वर और बालाकोट / Nageshwar and Balakot"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) चोलिस्तान और बनावली / Cholistan and Banawali\nExplanation: चोलिस्तान (पाकिस्तान) के कई स्थलों और बनावली (हरियाणा) से मिट्टी से बने हल के प्रतिरूप (terracotta models of the plough) मिले हैं।"
+            },
+            {
+              "id": 9,
+              "question": "हड़प्पा सभ्यता के किस पुरास्थल से मिले जलाशयों का प्रयोग संभवतः कृषि के लिए जल संचयन हेतु किया जाता था?\nWater reservoirs found at which archaeological site of the Harappan civilisation were possibly used for water harvesting for agriculture?",
+              "options": [
+                "(A) हड़प्पा / Harappa",
+                "(B) कालीबंगन / Kalibangan",
+                "(C) चन्हूदड़ो / Chanhudaro",
+                "(D) धौलावीरा / Dholavira"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) धौलावीरा / Dholavira\nExplanation: धौलावीरा (गुजरात) से विशाल जलाशय (water reservoirs) मिले हैं, जिनका उपयोग कृषि के लिए जल संचयन हेतु किया जाता था।"
+            },
+            {
+              "id": 10,
+              "question": "हड़प्पा सभ्यता की जल निकास प्रणाली और सड़कों की बनावट किस पद्धति पर आधारित थी?\nOn which system was the drainage system and layout of streets of the Harappan civilisation based?",
+              "options": [
+                "(A) वृत्ताकार पद्धति / Circular system",
+                "(B) ग्रिड पद्धति / Grid system",
+                "(C) त्रिभुजाकार पद्धति / Triangular system",
+                "(D) सीढ़ीनुमा पद्धति / Stepped system"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) ग्रिड पद्धति / Grid system\nExplanation: हड़प्पा शहरों की सड़कें और नालियाँ ग्रिड पद्धति (Grid system) पर बनाई गई थीं, जो एक-दूसरे को समकोण (90°) पर काटती थीं।"
+            },
+            {
+              "id": 11,
+              "question": "हड़प्पा सभ्यता की सभी बस्तियों में प्रयोग की जाने वाली ईंटों की लंबाई, चौड़ाई और ऊँचाई का मानकीकृत अनुपात क्या था?\nWhat was the standardised ratio of length, breadth, and height of bricks used in all Harappan settlements?",
+              "options": [
+                "(A) 3:2:1",
+                "(B) 4:2:1",
+                "(C) 5:3:1",
+                "(D) 4:3:2"
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) 4:2:1\nExplanation: सभी हड़प्पा बस्तियों में उपयोग की जाने वाली ईंटों (लंबाई : चौड़ाई : ऊँचाई) का मानकीकृत अनुपात 4:2:1 था।"
+            },
+            {
+              "id": 12,
+              "question": "(सितंबर-अक्टूबर 2026): 20वें एशियाई खेल 2026 कहाँ आयोजित हुए?\n(September-October 2026): Where were the 20th Asian Games 2026 held?",
+              "options": [
+                "(A) हांग्जो (चीन) / Hangzhou (China)",
+                "(B) जकार्ता (इंडोनेशिया) / Jakarta (Indonesia)",
+                "(C) आइची-नागोया (जापान) / Aichi-Nagoya (Japan)",
+                "(D) दोहा (क़तर) / Doha (Qatar)"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) आइची-नागोया (जापान) / Aichi-Nagoya (Japan)\nExplanation: 20वें एशियाई खेल 19 सितंबर 2026 से 4 अक्टूबर 2026 तक आइची-नागोया (जापान) में आयोजित हुए।"
+            },
+            {
+              "id": 13,
+              "question": "(5 अक्टूबर 2026): 2026 का चिकित्सा (Physiology or Medicine) नोबेल किस खोज के लिए दिया गया?\n(5 October 2026): For which discovery was the 2026 Nobel Prize in Physiology or Medicine awarded?",
+              "options": [
+                "(A) mRNA टीके / mRNA vaccines",
+                "(B) माइक्रोRNA की खोज / Discovery of microRNA",
+                "(C) परिधीय प्रतिरक्षा सहनशीलता / Peripheral immune tolerance",
+                "(D) प्रकाश-संवेदी आयन चैनल और ऑप्टोजेनेटिक्स / Light-sensitive ion channels and optogenetics"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) प्रकाश-संवेदी आयन चैनल और ऑप्टोजेनेटिक्स / Light-sensitive ion channels and optogenetics\nExplanation: 2026 का चिकित्सा नोबेल पुरस्कार Karl Deisseroth, Peter Hegemann और Georg Nagel को प्रकाश-संवेदी आयन चैनल और ऑप्टोजेनेटिक्स की खोज के लिए दिया गया।"
+            },
+            {
+              "id": 14,
+              "question": "(9 अक्टूबर 2026): 2026 का नोबेल शांति पुरस्कार किसे दिया गया?\n(9 October 2026): Who was awarded the 2026 Nobel Peace Prize?",
+              "options": [
+                "(A) डोनाल्ड ट्रंप / Donald Trump",
+                "(B) मारिया कोरीना मचाडो / Maria Corina Machado",
+                "(C) नवनीथम (नवी) पिल्लै / Navanethem (Navi) Pillay",
+                "(D) अंतर्राष्ट्रीय आपराधिक न्यायालय (ICC) / International Criminal Court (ICC)"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) नवनीथम (नवी) पिल्लै / Navanethem (Navi) Pillay\nExplanation: 2026 का नोबेल शांति पुरस्कार नवनीथम (नवी) पिल्लै को दिया गया।"
+            },
+            {
+              "id": 15,
+              "question": "मोहनजोदड़ो के 'विशाल स्नानागार' (Great Bath) के फर्श से पानी के रिसाव को रोकने के लिए ईंटों को किस प्रकार जलबद्ध (Watertight) किया गया था?\nHow were the bricks made watertight to prevent seepage of water from the floor of the 'Great Bath' of Mohenjodaro?",
+              "options": [
+                "(A) ईंटों को किनारे पर खड़ा रखकर तथा जिप्सम के गारे के प्रयोग से / By setting bricks on edge and using gypsum mortar",
+                "(B) केवल चिकनी मिट्टी और चूने का लेप लगाकर / By applying a coat of clay and lime only",
+                "(C) तांबे की चादरों को बिछाकर / By laying copper sheets",
+                "(D) पत्थर की बड़ी शिलाओं को आपस में जोड़कर / By joining large stone slabs together"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) ईंटों को किनारे पर खड़ा रखकर तथा जिप्सम के गारे के प्रयोग से\nExplanation: विशाल स्नानागार (Great Bath) के फर्श को जलबद्ध (watertight) बनाने के लिए ईंटों को किनारे पर खड़ा रखकर और जिप्सम के गारे (gypsum mortar) का प्रयोग किया गया था।"
+            },
+            {
+              "id": 16,
+              "question": "हड़प्पा सभ्यता में शंख से बनी वस्तुओं (जैसे चूड़ियाँ, करछियाँ तथा पच्चीकारी की वस्तुएँ) के निर्माण के विशिष्ट केंद्र कौन-से दो स्थल थे?\nWhich two sites were specialised centres for making shell objects (such as bangles, ladles, and inlay work) in the Harappan civilisation?",
+              "options": [
+                "(A) हड़प्पा और मोहनजोदड़ो / Harappa and Mohenjodaro",
+                "(B) कालीबंगन और बनावली / Kalibangan and Banawali",
+                "(C) शोर्तुगई और खेतड़ी / Shortughai and Khetri",
+                "(D) नागेश्वर और बालाकोट / Nageshwar and Balakot"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) नागेश्वर और बालाकोट / Nageshwar and Balakot\nExplanation: नागेश्वर और बालाकोट दोनों समुद्र तट के समीप स्थित थे और शंख (shell) से बनी वस्तुओं के निर्माण के विशिष्ट केंद्र थे।"
+            },
+            {
+              "id": 17,
+              "question": "अत्यंत मूल्यवान नीले रंग के पत्थर 'लाजवर्द मणि' (Lapis Lazuli) के सबसे अच्छे स्रोत के समीप हड़प्पावासियों ने कहाँ बस्ती स्थापित की थी?\nWhere did the Harappans establish a settlement near the best source of the highly valued blue stone 'Lapis Lazuli'?",
+              "options": [
+                "(A) लोथल (गुजरात) / Lothal (Gujarat)",
+                "(B) खेतड़ी (राजस्थान) / Khetri (Rajasthan)",
+                "(C) शोर्तुगई (अफ़ग़ानिस्तान) / Shortughai (Afghanistan)",
+                "(D) मगन (ओमान) / Magan (Oman)"
+              ],
+              "correctAnswer": 2,
+              "solutionHinglish": "Ans (C) शोर्तुगई (अफ़ग़ानिस्तान) / Shortughai (Afghanistan)\nExplanation: हड़प्पावासियों ने अफ़ग़ानिस्तान के शोर्तुगई (Shortughai) में बस्ती स्थापित की थी, जो नीले रंग के पत्थर 'लाजवर्द मणि' (Lapis Lazuli) के सबसे अच्छे स्रोत के पास था।"
+            },
+            {
+              "id": 18,
+              "question": "हड़प्पा सभ्यता के लोग सोना (Gold) मुख्य रूप से किस क्षेत्र से प्राप्त करते थे?\nFrom which region did the people of the Harappan civilisation mainly obtain Gold?",
+              "options": [
+                "(A) दक्षिण भारत (आधुनिक कर्नाटक) / South India (modern Karnataka)",
+                "(B) नागेश्वर और बालाकोट / Nageshwar and Balakot",
+                "(C) दक्षिणी राजस्थान / Southern Rajasthan",
+                "(D) बहरीन द्वीप / Bahrain Island"
+              ],
+              "correctAnswer": 0,
+              "solutionHinglish": "Ans (A) दक्षिण भारत (आधुनिक कर्नाटक) / South India (modern Karnataka)\nExplanation: हड़प्पा सभ्यता के लोग सोना (Gold) मुख्य रूप से दक्षिण भारत (आधुनिक कर्नाटक के कोलार क्षेत्र) से प्राप्त करते थे।"
+            },
+            {
+              "id": 19,
+              "question": "हड़प्पा सभ्यता की लिपि के संबंध में निम्नलिखित में से कौन-सा कथन सत्य है?\nWhich of the following statements is true regarding the script of the Harappan civilisation?",
+              "options": [
+                "(A) यह वर्णमालीय लिपि थी जिसमें केवल 26 अक्षर थे। / It was an alphabetic script having only 26 letters.",
+                "(B) यह संभवतः दाएँ से बाएँ लिखी जाती थी और अभी तक पढ़ी नहीं जा सकी है। / It was probably written from right to left and has not been deciphered yet.",
+                "(C) यह बाएँ से दाएँ लिखी जाती थी और संस्कृत भाषा का प्रारंभिक रूप थी। / It was written from left to right and was an early form of the Sanskrit language.",
+                "(D) इसके चिह्नों की संख्या 50 से कम थी। / The number of its signs was less than 50."
+              ],
+              "correctAnswer": 1,
+              "solutionHinglish": "Ans (B) यह संभवतः दाएँ से बाएँ लिखी जाती थी और अभी तक पढ़ी नहीं जा सकी है।\nExplanation: हड़प्पा लिपि चित्रात्मक थी (इसमें लगभग 375 से 400 चिह्न थे), यह संभवतः दाएँ से बाएँ लिखी जाती थी और आज तक पढ़ी नहीं जा सकी है।"
+            },
+            {
+              "id": 20,
+              "question": "हड़प्पा सभ्यता में विनिमय की सूक्ष्म और परिशुद्ध प्रणाली को नियंत्रित करने वाले बाट (Weights) सामान्यतः किस पत्थर से बनाए जाते थे?\nWeights used to regulate a precise and minute system of exchanges in the Harappan civilisation were generally made of which stone?",
+              "options": [
+                "(A) सेलखड़ी / Steatite",
+                "(B) लाजवर्द मणि / Lapis Lazuli",
+                "(C) बलुआ पत्थर / Sandstone",
+                "(D) चर्ट / Chert"
+              ],
+              "correctAnswer": 3,
+              "solutionHinglish": "Ans (D) चर्ट / Chert\nExplanation: हड़प्पा सभ्यता में तौलने के बाट (Weights) सामान्यतः 'चर्ट' (Chert) नामक पत्थर से बनाए जाते थे और ये आमतौर पर घनाकार (cubical) होते थे।"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
